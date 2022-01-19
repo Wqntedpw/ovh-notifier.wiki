@@ -1,7 +1,10 @@
+# Discord
+_Official documentation [here](https://support.discord.com/hc/en-us/articles/228383668-Utiliser-les-Webhooks)._
+
 # Telegram
 ## How to get Token and chatID for Telegram notifier
 
-Official notice available [here](https://core.telegram.org/bots#6-botfather).
+_Official documentation [here](https://core.telegram.org/bots#6-botfather)._
 
 ### How to create your bot ?
 
