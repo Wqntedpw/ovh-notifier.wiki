@@ -1,5 +1,9 @@
 # Discord
 _Official documentation [here](https://support.discord.com/hc/en-us/articles/228383668-Utiliser-les-Webhooks)._
+## How to create your webhook token ?
++ Edit your channel (you must have the right)
++ Go in the integration section
++ New Webhook, copy url and paste it in Discord section in the config file
 
 # Telegram
 ## How to get Token and chatID for Telegram notifier
